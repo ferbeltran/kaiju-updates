@@ -6,6 +6,35 @@
       <title>Kaiju 1.1.0</title>
       <sparkle:version>1.1.0</sparkle:version>
       <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <pubDate>Tue, 01 Dec 2026 07:09:22 +0000</pubDate>
+      <description><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px}h1,h2{font-size:15px}</style><h2>Kaiju 1.1</h2>
+<p>This is the biggest update since launch, and Kaiju now runs on Windows too.</p>
+<h3>Songs</h3>
+<p>Every PCG now has a Songs tab showing the songs in the .SNG you saved with it. You can open a song in a piano roll and change it right there: move notes, add or delete them, transpose, quantize, and edit pedal, pitch bend and CCs. Hit Play to hear it on your computer. Odd meters like 3/4, 6/8 and 7/8 come through as you recorded them. And if you sort or compact your Programs, your songs follow them, so they still play the right sounds on the KRONOS.</p>
+<h3>A proper Combi window</h3>
+<p>Double-click a Combi and it opens laid out like the KRONOS: mixer, EQ, MIDI, key zones, scenes and Audio In. You can drag tracks to copy or reorder them, and if a Combi has no scenes, Kaiju can set them up with one click.</p>
+<h3>Used by</h3>
+<p>Select a Program and Kaiju shows you every Combi, Set List slot and Program that uses it. Click one to jump straight to it. No more guessing before you overwrite something.</p>
+<h3>Set Lists</h3>
+<p>Slots can now play a song. You can search all your Set Lists for a song, and bring songs in from a library with their sounds. In Dual View, drop a slot on another slot to replace it, or just before it to insert it.</p>
+<h3>Kaiju for Windows</h3>
+<p>It's the same Kaiju, it reads and writes the same files, and you can use the same licence on it. It runs on regular Intel/AMD PCs and on ARM ones like Surface and Snapdragon laptops. Your licence still covers 3 computers, Mac or PC, in any mix.</p>
+<h3>Also new</h3>
+<ul>
+<li>It runs on macOS 14 Sonoma now, not just 15.
+</li>
+<li>âŒ˜1â€“âŒ˜7 switch tabs.
+</li>
+<li>Sample Builder has Undo, and you can drag samples to reorder them.
+</li></ul>
+<p>Thanks to everyone who tried the betas and sent feedback. A lot of this came from you.</p>]]></description>
+      <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/windows/Kaiju-Setup-1.1.0.exe" sparkle:os="windows-x64" length="41403219" type="application/octet-stream"
+                 sparkle:installerArguments="/SILENT /SP- /NOCANCEL /NORESTART" sparkle:edSignature="TpkAp3gSgAE9jEVGV5j5WzKTXwyuC+Mem01ha8rSESY8TO8fqE23drpJW8hgL4NgbwDTJp1Q2MIkQbvdRTodAA=="/>
+    </item>
+    <item>
+      <title>Kaiju 1.1.0</title>
+      <sparkle:version>1.1.0</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
       <pubDate>Tue, 01 Dec 2026 06:59:37 +0000</pubDate>
       <description><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px}h1,h2{font-size:15px}</style><h2>Kaiju 1.1</h2>
 <p>This is the biggest update since launch, and Kaiju now runs on Windows too.</p>
@@ -23,7 +52,7 @@
 <ul>
 <li>It runs on macOS 14 Sonoma now, not just 15.
 </li>
-<li>⌘1–⌘7 switch tabs.
+<li>âŒ˜1â€“âŒ˜7 switch tabs.
 </li>
 <li>Sample Builder has Undo, and you can drag samples to reorder them.
 </li></ul>
