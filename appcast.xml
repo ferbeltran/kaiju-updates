@@ -9,79 +9,26 @@
             <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px}h1,h2{font-size:15px}</style><h2>Kaiju 1.1</h2>
-<p>Songs, a Combi window laid out like the KRONOS, and Kaiju for Windows.</p>
+<p>This is the biggest update since launch, and Kaiju now runs on Windows too.</p>
 <h3>Songs</h3>
-<ul>
-<li><b>A Songs tab for each PCG:</b> the songs of the .SNG saved with your PCG. Open a .SNG directly too (File › Open or a double-click): it opens with its PCG, on the Songs tab.
-</li>
-<li><b>Edit a song's notes in a piano roll:</b> add, move, lengthen and delete notes; box selection; cut, copy and paste where you click; duplicate; transpose; quantize; louder / softer; arrow keys.
-</li>
-<li><b>Controllers in the piano roll:</b> CC, pedal, Pitch Bend and Aftertouch, shown and edited in a lane that folds away.
-</li>
-<li><b>Measures in any meter</b> (3/4, 6/8, 7/8…), as the song's master track sets them. Checked on a song recorded on a KRONOS.
-</li>
-<li><b>Notes on empty tracks and after a track's last measure.</b>
-</li>
-<li><b>Play the song on your computer</b> with General MIDI sounds chosen from each track's Program. Play follows your edits, with a playhead and a Follow button.
-</li>
-<li><b>Songs follow their Programs:</b> when you save a PCG whose Programs moved (sorted, compacted), its .SNG is updated so the songs still play the same sounds.
-</li>
-<li><b>Save as… takes the songs along</b>, and ⌘S / Ctrl+S on the Songs tab saves the .SNG, keeping a backup of the previous file.
-</li></ul>
-<h3>Combis</h3>
-<ul>
-<li><b>Combis open in their own window, laid out like the KRONOS:</b> double-click a Combi (or right-click › Details…). Mixer, Timbre EQ, MIDI, MIDI Filter, Key Zones, Scenes and Audio In. Arrows go to the previous / next Combi.
-</li>
-<li><b>Copy and reorder tracks</b> by dragging them, or right-click › Copy Tn to.
-</li>
-<li><b>Rename a track's Program</b> from the Combi, and add track numbers to Program names.
-</li>
-<li><b>Scenes:</b> a Combi without scenes says so, warns when its KARMA plays patterns, and sets them up in one click.
-</li></ul>
-<h3>Programs</h3>
-<ul>
-<li><b>"Used by" in a Program's panel:</b> the Combis that play it (and on which tracks), the Set List slots that call it and the Programs whose Drum Track it is. Click one to go there.
-</li></ul>
+<p>Every PCG now has a Songs tab showing the songs in the .SNG you saved with it. You can open a song in a piano roll and change it right there: move notes, add or delete them, transpose, quantize, and edit pedal, pitch bend and CCs. Hit Play to hear it on your computer. Odd meters like 3/4, 6/8 and 7/8 come through as you recorded them. And if you sort or compact your Programs, your songs follow them, so they still play the right sounds on the KRONOS.</p>
+<h3>A proper Combi window</h3>
+<p>Double-click a Combi and it opens laid out like the KRONOS: mixer, EQ, MIDI, key zones, scenes and Audio In. You can drag tracks to copy or reorder them, and if a Combi has no scenes, Kaiju can set them up with one click.</p>
+<h3>Used by</h3>
+<p>Select a Program and Kaiju shows you every Combi, Set List slot and Program that uses it. Click one to jump straight to it. No more guessing before you overwrite something.</p>
 <h3>Set Lists</h3>
-<ul>
-<li><b>Slots that play a Song</b>, chosen by name.
-</li>
-<li><b>Find a song in every Set List</b> by its name, its sound or its notes.
-</li>
-<li><b>Import Songs from a library:</b> each track finds its sound in your PCG, even if you moved it.
-</li>
-<li>The Graphic EQ panel folds away.
-</li>
-<li><b>Dual View:</b> let a slot go on another slot to replace it, or just before it to insert it; an outline or a bar shows which while you drag.
-</li></ul>
-<h3>Global</h3>
-<ul>
-<li><b>Audio In:</b> the six inputs that Combis set to Use Global Setting play through.
-</li></ul>
+<p>Slots can now play a song. You can search all your Set Lists for a song, and bring songs in from a library with their sounds. In Dual View, drop a slot on another slot to replace it, or just before it to insert it.</p>
 <h3>Kaiju for Windows</h3>
+<p>It's the same Kaiju, it reads and writes the same files, and you can use the same licence on it. It runs on regular Intel/AMD PCs and on ARM ones like Surface and Snapdragon laptops. Your licence still covers 3 computers, Mac or PC, in any mix.</p>
+<h3>Also new</h3>
 <ul>
-<li><b>Kaiju comes to Windows:</b> the same Kaiju on a PC, Windows 10 and 11, x64 (Intel/AMD) and ARM64 (Surface, Snapdragon), with one installer each.
+<li>It runs on macOS 14 Sonoma now, not just 15.
 </li>
-<li><b>The same licence:</b> your Kaiju licence works on Windows too. Its 3 devices are counted across Macs and PCs together.
+<li>⌘1–⌘7 switch tabs.
+</li>
+<li>Sample Builder has Undo, and you can drag samples to reorder them.
 </li></ul>
-<h3>Other</h3>
-<ul>
-<li><b>Runs on macOS 14 Sonoma</b> (it needed 15).
-</li>
-<li><b>Smoother slot grids:</b> scrolling and clicking in big PCGs is quicker, above all on Intel Macs.
-</li>
-<li><b>NEW stays on a new sound</b> when it's compacted, sorted or moved.
-</li>
-<li><b>⌘1–⌘7</b> switch a PCG's tabs.
-</li>
-<li><b>Import:</b> with "Keep the library's slot" off, sounds go from the slot you chose.
-</li>
-<li><b>Sample Builder:</b> drag samples to reorder them; Undo / Redo.
-</li>
-<li><b>Clearer message for samples Kaiju can't find:</b> they may already be loaded on your KRONOS.
-</li>
-<li>The licence is checked with Gumroad every 7 days when you're online.
-</li></ul>]]></description>
+<p>Thanks to everyone who tried the betas and sent feedback. A lot of this came from you.</p>]]></description>
             <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju-1.1.0-20261130.2255.zip" length="17796676" type="application/octet-stream" sparkle:edSignature="D5dfCnGhjwJ7tLj+mJBJspfgcIhPCVlr0fnzu4QS+w3xQDUXggwUQcAghpsfjoysmaYeTj82p+9EHED+kcwWDA=="/>
             <sparkle:deltas>
                 <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju20261130.2255-20261117.1601.delta" sparkle:deltaFrom="20261117.1601" length="3894902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AUn2y1T6RCj6Y/VRqXJAPsaaMzXG8sDOfVTaDg7bBUjBFkFkBv+b2g7eUaWMOJWwG5nk/zillL1BiM5tgbuEAw=="/>
