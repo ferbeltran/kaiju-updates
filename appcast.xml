@@ -3,6 +3,50 @@
     <channel>
         <title>Kaiju</title>
         <item>
+            <title>1.1.1</title>
+            <pubDate>Wed, 02 Dec 2026 23:03:03 -0700</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261202.2302</sparkle:version>
+            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px}h1,h2{font-size:15px}</style><h2>Kaiju 1.1.1 beta 2</h2>
+<h3>Copy and paste</h3>
+<ul>
+<li><b>Copy Drum Kits or not:</b> when Programs you paste from another PCG use Drum Kits this PCG doesn't have, Kaiju asks. "Don't Copy Drum Kits" brings only the Programs you copied, without the extra drum Programs of their Drum Tracks. Tick "Don't ask again" to keep your answer; Settings › Importing changes it.
+</li>
+<li><b>No wave sequence bank? Kaiju adds one.</b> Pasting into a PCG saved with only some banks adds an empty wave sequence bank when the sounds need it. On Import, "Where does … go?" offers to add the missing bank.
+</li></ul>
+<h3>Set Lists</h3>
+<ul>
+<li><b>Initialize, with their sounds…:</b> select slots and remove them together with the Combis and Programs they play, when nothing else in the PCG uses them. Handy after copying a whole Set List from a library: delete the songs you don't want and their sounds go too.
+</li>
+<li><b>⌘C / ⌘V on a Set List</b> in the list on the left.
+</li>
+<li>A slot no longer shows another Set List's name after switching lists.
+</li></ul>
+<h3>Also new</h3>
+<ul>
+<li><b>Rename an open PCG</b> from the sidebar (right-click › Rename…), with its .SNG and .KSC.
+</li>
+<li><b>The SGX-2 piano</b> a Program uses shows in its panel ("SGX-2 Berlin Grand"), so you know before copying it to a keyboard that may not have it.
+</li>
+<li><b>Track numbers in Program names</b> now list every track a Program plays in ("Eye Of The T1,5,7").
+</li>
+<li>Clearer wording: "Required User Samples", "Internal KRONOS sample data used", and How Scenes Work.
+</li>
+<li>Closing the main window with its red button no longer leaves Kaiju without a window: click the Dock icon to bring it back.
+</li></ul>
+<p>Thanks, Narf, for all the reports.</p>]]></description>
+            <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju-1.1.1-beta2-20261202.2302.zip" length="18082459" type="application/octet-stream" sparkle:edSignature="JLeCNzHKF3F4Nnw86GoM/K4fBtOgkwfqyQzUTcFcbSpMzVgAyh2gYXfFAcG8Sicc9qW1zI+reWxSaj3rae8NDw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261202.2302-20261130.2255.delta" sparkle:deltaFrom="20261130.2255" length="3755902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mWXdqtDFCZMmbShfL2eyPLNzqXtHUCnqnpV38SpWm9pcCNRNHNLtkON1bH85JtvTdArq68jL1mzsu9XY3e7EAA=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261202.2302-20261117.1601.delta" sparkle:deltaFrom="20261117.1601" length="4682942" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LijLLJaM0M0SPQs0jbGghA9Aj0+0YwvNlgPDYkbfrFM9BIw0LCa14xgSiVm5qMKQXZNCpu8QXU/H9FEJasCmBw=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261202.2302-20261112.2336.delta" sparkle:deltaFrom="20261112.2336" length="6432886" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="a86/pFZqawz88KWBo0bHASXwUoS93CKMofwNLcd4q+Efu1qupjaAhwkR7IB1rfavw/babsmBZF0/6P5TOUSDCg=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261202.2302-20261112.1605.delta" sparkle:deltaFrom="20261112.1605" length="6483538" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AWG1ij8C9ujT6ESlm8Ud1sMSF+aU5+6tNcWOhO8u6dktQR00hr6x58EOKVCOgdnUmUAf/CyZVgMQ7QoY+4W1Cg=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261202.2302-20261111.1615.delta" sparkle:deltaFrom="20261111.1615" length="6599770" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qEklOUzZ69Q04vWA40QxP+tVXuIslqAUkQ48ZBShVD/zQUvTqqxPBCdBwcD6ETJvK+Kq5UZFBjwwv2AoM2r4CA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.0</title>
             <pubDate>Mon, 30 Nov 2026 22:56:06 -0700</pubDate>
             <sparkle:version>20261130.2255</sparkle:version>
