@@ -4,6 +4,43 @@
         <title>Kaiju</title>
         <item>
             <title>1.2.0</title>
+            <pubDate>Sat, 12 Dec 2026 12:11:49 -0700</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261212.1211</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px}h1,h2{font-size:15px}</style><h2>Kaiju 1.2 beta 5</h2>
+<h3>Combi effects</h3>
+<p>The Combi window has a new <b>Effects</b> page: where each track's sound goes and what the effects do with it, on one screen.</p>
+<ul>
+<li><b>Routing:</b> each track's <b>Bus Select</b> (L/R, an Insert Effect, an individual output or Off) and its <b>Send 1</b> / <b>Send 2</b> to the Master Effects. A track that goes through an IFX uses that IFX's sends, so its own appear faded.
+</li>
+<li><b>Insert Effects:</b> the 12 IFX with the tracks that feed each one. The arrow at the bottom of an IFX opens a menu to chain it into any later IFX or send it out to a bus. The IFXs the selected track goes through are outlined.
+</li>
+<li><b>Choose an effect:</b> click an effect's name in any IFX, Master or Total Effect to pick another type from a list with a search field. It starts with the settings of a sound that uses it (a factory one when there is); adjust them on the KRONOS. 46 effects, mostly the double ones, aren't available yet and show greyed.
+</li>
+<li><b>Switches and Return:</b> each effect turns on and off with its switch, and each Master Effect's <b>Return</b> knob sets how much of it comes back into L/R.
+</li></ul>
+<p>Every change is one Undo step.</p>
+<h3>Fixes</h3>
+<ul>
+<li><b>Compare with…</b> named the wrong effect when an effect's settings changed: it showed the next effect's.
+</li>
+<li>Pasting set list slots, or a whole set list, from a KRONOS 2 / 3 PCG into a KRONOS X now plays the factory stand-in for an EXs18 program, as importing does. Before, those slots pointed at a copy of the program, silent there.
+</li>
+<li><b>Windows:</b> Sample Builder projects (.ksp) and the recovery copy failed to save over an existing file, which stopped Kaiju.
+</li></ul>]]></description>
+            <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju-1.2.0-beta5-20261212.1211.zip" length="19144604" type="application/octet-stream" sparkle:edSignature="wYenUVBoMp8GefXvhqJg9aCYjuGQ/nsnV3Q6kzuMo8RiB6VJOYw2NbhabRGf7qI5bb0foQ0xeF/pK//Q9H5+CQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261212.1211-20261211.1859.delta" sparkle:deltaFrom="20261211.1859" length="2839450" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yEaMAREVdkp2sbsZqGRS+3rSoKu3A1o94IjCL15bAP0cRJWSjMoux80S2UTqGTUoMjB0RBX9iW0flxw7v1PlBQ=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261212.1211-20261210.2233.delta" sparkle:deltaFrom="20261210.2233" length="3579950" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="v8A3NvJMU3vime361VtxIxSbeJ+q8KnzycdmBf05110XQkC68FqP1Pr+oraJcje/7Ntqa+Ln1Tu19C2E6yyXDQ=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261212.1211-20261210.1826.delta" sparkle:deltaFrom="20261210.1826" length="3602146" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SU+vLzbabMnxQiqIVMCDXRq7/yzHUTIwjyuADte/5Cyayon2OpKFzP2F+dXVd8Kv385EW8thkfMLbqsnfSb2Cg=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261212.1211-20261209.1039.delta" sparkle:deltaFrom="20261209.1039" length="3736670" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0c3ec7MjPab2U4wLErDqqrkh+c3ydFSYbMHtTm54EKLkAGoOuXPydfeggEW+bImYNbVZdYS0+xBm/EzruKf5AA=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261212.1211-20261208.0931.delta" sparkle:deltaFrom="20261208.0931" length="3756418" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KqEpEdjPBH/glaMf8BJal9cRSxS1YVz0B8Ml49nUFpMRDD2Zn2B28jNI7Z92LUaF8/VzET34NwmJLUr3rbxQBQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.2.0</title>
             <pubDate>Fri, 11 Dec 2026 19:00:06 -0700</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>20261211.1859</sparkle:version>
