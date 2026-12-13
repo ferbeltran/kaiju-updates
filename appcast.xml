@@ -4,6 +4,70 @@
         <title>Kaiju</title>
         <item>
             <title>1.2.0</title>
+            <pubDate>Sun, 13 Dec 2026 13:50:13 -0700</pubDate>
+            <sparkle:version>20261213.1349</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px}h1,h2{font-size:15px}</style><h2>Kaiju 1.2</h2>
+<p>A lot of this version came from building sound packs myself and from your reports during the betas. Here's what's new.</p>
+<h3>Combi effects</h3>
+<p>Double-click a Combi and there's a new Effects page. You see where every track's sound goes, its sends to the Master Effects, the 12 Insert Effects with the tracks feeding each one, and the Master and Total Effects. Click an effect's name to choose another one, send an IFX into a later IFX or out to any bus, turn effects on and off, and set each Master Effect's Return. Fine-tuning an effect's parameters is still done on the KRONOS.</p>
+<h3>Compare with…</h3>
+<p>Right-click a Program, choose Compare with… and pick another one. Kaiju first tells you if the two sound the same, then lists what's different, named as on the KRONOS ("OSC1 Amplifier EG › Attack Time 0 → 23"). Great for finding out what you changed in that copy you saved months ago.</p>
+<h3>Sub-categories</h3>
+<p>Picking a sound by category now groups it by sub-category (A.Piano, Real E.Piano…), and the Programs and Combis tabs can narrow a category down to one of them.</p>
+<h3>KRONOS 2 and 3 sounds on a KRONOS or KRONOS X</h3>
+<p>Libraries made on a KRONOS 2 or 3 can use the Berlin Grand (EXs17) or the KORG EXs Collection (EXs18), which the first KRONOS and the KRONOS X don't have. Those tracks used to go silent. Now, when you import or paste them into a KRONOS or KRONOS X PCG, Kaiju adapts them: Berlin pianos play the German D Grand, and EXs18 sounds play a factory Program of the same kind. You can choose a different one, or turn it off if you have those sounds loaded.</p>
+<h3>Sample Builder</h3>
+<ul>
+<li><b>Projects:</b> save your whole session as a project (.ksp) and keep working on a bank another day, on the Mac or on Windows. If Kaiju closes before you save, it offers to recover your work.
+</li>
+<li><b>KRONOS multisamples come in too:</b> drop a .KMP or a whole sample bank (.KSC) and edit it like your own samples.
+</li>
+<li><b>Better note detection:</b> samples recorded at a steady interval are read as a sequence, so one note heard wrong no longer shifts every zone after it.
+</li>
+<li><b>Easier editing:</b> drag zone edges and root keys right on the keyboard, drag the values in the zone list, and choose where the root sits in each zone, as on the KRONOS.
+</li>
+<li><b>Smoother loops:</b> Seamless end and Crossfade in Edit sample. Loops also no longer click on the KRONOS: if you made a bank with an older version, save it again.
+</li>
+<li><b>+12dB is now your choice,</b> off by default, so banks play at the level of your audio.
+</li>
+<li><b>Rename a sample</b> with a double-click.
+</li></ul>
+<h3>Building sound packs</h3>
+<ul>
+<li><b>Copy Drum Kits or not:</b> when Programs you paste need Drum Kits your PCG doesn't have, Kaiju asks if you want to bring them.
+</li>
+<li><b>Missing wave sequence bank?</b> Kaiju adds one when the sounds need it.
+</li>
+<li><b>Global from another PCG:</b> a PCG saved without Global can take the user scales and category names from another PCG of the same keyboard.
+</li></ul>
+<h3>Set Lists</h3>
+<ul>
+<li><b>Initialize, with their sounds:</b> remove slots together with the Combis and Programs they play, if nothing else uses them. Perfect after copying a whole Set List from a library.
+</li>
+<li><b>Copy and paste a whole Set List</b> with ⌘C / ⌘V.
+</li></ul>
+<h3>Also new</h3>
+<ul>
+<li>Rename an open PCG from the sidebar, along with its .SNG and .KSC.
+</li>
+<li>A Program's panel shows when it uses the SGX-2 piano, so you know before copying it to a keyboard that may not have it.
+</li>
+<li>Plus a good number of fixes.
+</li></ul>
+<p>Thanks again to everyone who tried the betas, and a special thanks to Narf for all the reports and ideas.</p>]]></description>
+            <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju-1.2.0-20261213.1349.zip" length="19234381" type="application/octet-stream" sparkle:edSignature="rvVkGYAH9/Lsh8g0WzkTx6wJadgelo+HBrGPatLUr7UmyqMIAK0C53B+7iNISsucRiS9eNohGugYsXZ5JCffDg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju20261213.1349-20261212.1211.delta" sparkle:deltaFrom="20261212.1211" length="1247586" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kBCw5jlnpSJbxle8w0qC+VwhtgNwkraIjHdT37KFqYG3alGc07ZviKeC0t6s3MQnfSgE+ZKUBOmosUQgG1WSDA=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju20261213.1349-20261211.1859.delta" sparkle:deltaFrom="20261211.1859" length="2927158" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yRk43CTqwwX4d5xb5Wy3f+Mtr3LXha/POsF1/PYwqogE/lFengCjQUHxhErdZkfh+QjMIAtQ0Vya8ZM9H5VjAA=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju20261213.1349-20261210.2233.delta" sparkle:deltaFrom="20261210.2233" length="3634018" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wBK5xMACvwMlpA8kBckuFgX3EMb/Aef42GLvNnL1kYtzR/m2XRH9+6j0jhOL3QieUyKHONkVTQNrPq57oMu9Bg=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju20261213.1349-20261210.1826.delta" sparkle:deltaFrom="20261210.1826" length="3669046" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BdXVNZ22FLCg10ZukDrNsKfTraPH4mCfjXHV1X+j2AviwyU8VGT55/ku9ZAA/3+Z5wk3Ihz8hKkT/P7iaRrrBA=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju20261213.1349-20261209.1039.delta" sparkle:deltaFrom="20261209.1039" length="3790674" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TFGKeQK4dLxv0nrttTGNbTsf4a8A/mQOze6ruBTWslbVE5MUFVY8XUDsPPHr7OYLKY+jDvXYkH+qcEeL4rqDDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.2.0</title>
             <pubDate>Sat, 12 Dec 2026 12:11:49 -0700</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>20261212.1211</sparkle:version>
@@ -37,354 +101,6 @@
                 <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261212.1211-20261210.1826.delta" sparkle:deltaFrom="20261210.1826" length="3602146" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SU+vLzbabMnxQiqIVMCDXRq7/yzHUTIwjyuADte/5Cyayon2OpKFzP2F+dXVd8Kv385EW8thkfMLbqsnfSb2Cg=="/>
                 <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261212.1211-20261209.1039.delta" sparkle:deltaFrom="20261209.1039" length="3736670" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0c3ec7MjPab2U4wLErDqqrkh+c3ydFSYbMHtTm54EKLkAGoOuXPydfeggEW+bImYNbVZdYS0+xBm/EzruKf5AA=="/>
                 <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261212.1211-20261208.0931.delta" sparkle:deltaFrom="20261208.0931" length="3756418" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KqEpEdjPBH/glaMf8BJal9cRSxS1YVz0B8Ml49nUFpMRDD2Zn2B28jNI7Z92LUaF8/VzET34NwmJLUr3rbxQBQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.2.0</title>
-            <pubDate>Fri, 11 Dec 2026 19:00:06 -0700</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>20261211.1859</sparkle:version>
-            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px}h1,h2{font-size:15px}</style><h2>Kaiju 1.2 beta 4</h2>
-<h3>Sample Builder projects</h3>
-<p>A bank can take more than one sitting. <b>Project › Save project</b> keeps the whole Sample Builder session in a Kaiju Sampling Project (.ksp). It holds the multisamples, every zone with its root, range, tune, level and loop, the names, Volume and +12dB, and the audio itself with your edits. It opens again even if the original files moved, on the Mac or on Windows. <b>Project › Open project…</b> (or dropping the .ksp on the Sample Builder) brings it back as you left it.</p>
-<p>Kaiju also keeps a copy of a session you haven't saved as a project. If Kaiju closes before you save it, the Sample Builder offers to recover it the next time it opens.</p>
-<h3>KRONOS 2 / 3 sounds on a KRONOS or KRONOS X</h3>
-<p>A library made on a KRONOS 2 or 3 may use the EXs17 Berlin Grand or the EXs18 KORG EXs Collection, which a KRONOS or KRONOS X doesn't have. Those tracks went silent and showed in red, and set lists warned "Samples not loaded". Kaiju now adapts them when you import into a KRONOS / X PCG:</p>
-<ul>
-<li>Berlin pianos play the German D Grand.
-</li>
-<li>Combis play a factory Program of the same kind instead of an EXs18 sound (brass → Full Brass Section). The import screen lets you choose another one.
-</li></ul>
-<p>Pasting combis, programs, set list slots or a whole set list from another PCG does the same. A .KSC next to your PCG that loads those EXs counts as having them; turn off <b>Adapt them</b> in the import screen to copy the sounds as they are.</p>
-<h3>Sample Builder</h3>
-<ul>
-<li><b>Rename a sample:</b> double-click its name in the zone list (or right-click › Rename…). The new name is the one it gets on the KRONOS; your file keeps its own.
-</li>
-<li><b>"When saving:"</b> now stands before Volume and +12dB: both change the bank you save, not the samples in the window.
-</li>
-<li><b>+12dB on Windows:</b> the checkbox was missing there; it's next to "Volume when saving" now.
-</li></ul>]]></description>
-            <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju-1.2.0-beta4-20261211.1859.zip" length="18786295" type="application/octet-stream" sparkle:edSignature="QuTtCxDkDpaqKLG5rwzrr8EH35OyDHfHrFAUt2CJwZ1owXoeAPqhReA5No6Cn9umy4bxsu1vIc6BJgswGq5GCA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261211.1859-20261210.2233.delta" sparkle:deltaFrom="20261210.2233" length="3052166" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="eiGGCFUjtes4XJWFr0/jj93zAxANN/5e/jZfQL1WLsZ1WaPb/NWVdCseg7kmAqDdZq8MacQCi/NObXYIl2B2BA=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261211.1859-20261210.1826.delta" sparkle:deltaFrom="20261210.1826" length="2903934" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="C2BJ65v9t7D2XPg+ben5DV7aoI9v3LZyoS6YQ/BLctjD1u4WHhVAjkpzvvjmcFoe6kP+9ZxxZ2uMiJtS+paGAQ=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261211.1859-20261209.1039.delta" sparkle:deltaFrom="20261209.1039" length="3323246" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wyyNJ2z47mUUq9LF80r4gWaLsJkMWqQwPmcBxlpRJP7yBlUA6IW7vkq+ezlcmpRMHqXMmeXptzwZeg0Alb2lBQ=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261211.1859-20261208.0931.delta" sparkle:deltaFrom="20261208.0931" length="3345818" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Db/3Lg63Sds/FWm/yQ6x4DDqgpxnib8RyXDquwnBV61ed5HP/hMVpkgCdloBbi/4mlZB5tOTtOAk0A4iTrqtBA=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261211.1859-20261202.2302.delta" sparkle:deltaFrom="20261202.2302" length="3854474" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="v5IZacjfJ/bDGPsZ4mH3PSiuDV7/tGZAE6eDSn0XNKbcFjfRkzuVhndDHnszxNiC2JpLyCTDBVVcnMqFkPdfBg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.2.0</title>
-            <pubDate>Thu, 10 Dec 2026 22:34:43 -0700</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>20261210.2233</sparkle:version>
-            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px}h1,h2{font-size:15px}</style><h2>Kaiju 1.2 beta 3</h2>
-<h3>Compare with…</h3>
-<p>Right-click a Program, choose Compare with… and pick another one from any bank. Kaiju tells you first whether the two sound the same when played as saved, then lists what they differ in, named as on the KRONOS ("OSC1 Amplifier EG › Attack Time 0 → 23") and grouped by what it changes: the sound, the panel's controls, KARMA and the Drum Track. If their Drum Tracks play different Programs, "Compare these" compares those too.</p>
-<h3>Sub-categories</h3>
-<p>Choosing a sound by category now groups it by sub-category (A.Piano, Real E.Piano…), and the Programs and Combis tabs can narrow a category down to one of them. The names come from your PCG, so renamed ones show as you named them.</p>
-<h3>Building sound packs</h3>
-<ul>
-<li><b>Copy Drum Kits or not:</b> when Programs you paste from another PCG use Drum Kits this PCG doesn't have, Kaiju asks. "Don't Copy Drum Kits" brings only the Programs you copied. Tick "Don't ask again" to keep your answer; Settings › Importing changes it.
-</li>
-<li><b>No wave sequence bank? Kaiju adds one.</b> Pasting into a PCG saved with only some banks adds an empty wave sequence bank when the sounds need it, and the Wave Sequences tab can add one with a click.
-</li>
-<li><b>Global from another PCG:</b> a PCG saved without Global settings can get them from another PCG of the same keyboard, for the user scales or category names your sounds need. Use Add Global from… in the Global tab, or let Import offer it when the sounds need user scales.
-</li></ul>
-<h3>Sample Builder</h3>
-<ul>
-<li><b>Detect notes is surer:</b> samples recorded at a steady interval (one semitone, a minor third, an octave… apart, in file-name order) form a sequence. It fills in the notes that aren't clear and corrects one heard wrong, so a single misheard sample no longer shifts every zone after it.
-</li>
-<li><b>Zone handles:</b> a bar above the keyboard shows each zone. Drag the handle at a zone's end to stretch or shrink it.
-</li>
-<li><b>Drag a root on the keyboard:</b> drag a zone's dot to another key to make it the zone's root.
-</li>
-<li><b>Drag the values:</b> Root, Top, Tune and Level in the zone list follow a drag left and right (or up and down), as well as the arrows.
-</li>
-<li><b>Root on the left, center or right:</b> as on the KRONOS, choose where each sample's root key sits in its zone when spreading the samples over the keyboard.
-</li>
-<li><b>Seamless loops:</b> in Edit sample, Seamless end moves the loop's end to where the wave matches its start, and Crossfade blends the end of the loop into the audio before its start, for loops that don't bump.
-</li>
-<li><b>Loops play smoothly on the KRONOS:</b> Kaiju placed every loop's start one sample late, which made loops click on the keyboard. Save your bank again to fix it.
-</li>
-<li><b>+12dB is your choice:</b> samples were always saved with the KRONOS's +12dB switch on, so banks played 12 dB louder than your audio. Now it's a checkbox next to Volume, off by default.
-</li>
-<li><b>Labelled names:</b> the bank's name and the multisample's name now say which is which.
-</li>
-<li><b>KRONOS multisamples come in too:</b> drop a .KMP (with its sample folder) or a whole sample bank (.KSC) on the Sample Builder. Each multisample keeps its zones, root keys, tune, level and loops, ready to re-map or to save in a new bank.
-</li></ul>
-<h3>Set Lists</h3>
-<ul>
-<li><b>Initialize, with their sounds…:</b> select slots and remove them together with the Combis and Programs they play, when nothing else in the PCG uses them. Handy after copying a whole Set List from a library: delete the songs you don't want and their sounds go too.
-</li>
-<li><b>Copy and paste a Set List</b> in the list on the left (⌘C / ⌘V, Ctrl+C / Ctrl+V on Windows).
-</li></ul>
-<h3>Also new</h3>
-<ul>
-<li><b>Rename an open PCG</b> from the sidebar (right-click › Rename…), along with its .SNG and .KSC.
-</li>
-<li><b>The SGX-2 piano</b> a Program uses shows in its panel ("SGX-2 Berlin Grand"), so you know before copying it to a keyboard that may not have it.
-</li>
-<li><b>Track numbers in Program names</b> now list every track a Program plays in ("Eye Of The T1,5,7").
-</li>
-<li>Clearer wording in How Scenes Work, Save and Import.
-</li>
-<li>The Sample Builder no longer closes Kaiju when you remove a zone, or on Undo and Redo.
-</li></ul>
-<h3>On Windows</h3>
-<ul>
-<li>Play, Loop and the waveform in Multisamples now work with every library's samples.
-</li>
-<li>The user manual comes with Kaiju, in the Start menu, written for Windows.
-</li>
-<li>Betas update to the next beta through Check for Updates.
-</li></ul>
-<p>Thanks, Narf, for all the reports and ideas.</p>]]></description>
-            <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju-1.2.0-beta3-20261210.2233.zip" length="18531601" type="application/octet-stream" sparkle:edSignature="dID30eEnWdXc/pWh5mJSlnufThUrU1qXCiA0uT6jE6MRForLX1PSXxvsyXrAAsoUv88h1mBVhZRqpjwycIYhDw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261210.2233-20261210.1826.delta" sparkle:deltaFrom="20261210.1826" length="1661566" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="olxOzaJpdoYmczyNWitg8CiOlBHCelE0N57MrnKUfo54YtcyRGb52LmGno/3rRuweKGeiXKXAGejZfE0DYerAg=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261210.2233-20261209.1039.delta" sparkle:deltaFrom="20261209.1039" length="2329934" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1RZan6rGtZbNjwKq9H0C4Pegr5Ne/PYG1K/JC8eGi2crAJFVB0r/rYwcErqVgRLbFfqD9nj3JDAKuWL/ELcbAg=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261210.2233-20261208.0931.delta" sparkle:deltaFrom="20261208.0931" length="2366274" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="2jmXD3OU0yoPgeKDEqHsYn0JC3JLuhH0JkNcDKlhWRyOvb2XTv0a/vjOJty22mLuu2xsOuVFjqhEjX/b7vWYBA=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261210.2233-20261202.2302.delta" sparkle:deltaFrom="20261202.2302" length="3336962" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9BTp6f/WRPi+0moKqP6QRKlDE0tcz/OIgvlbf5UPlYT4fACkh3/O8TSVgAiU8QSDNvfK3TLmjAGs/uQ5raBaCA=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261210.2233-20261130.2255.delta" sparkle:deltaFrom="20261130.2255" length="4571278" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XjCoq7MavmRig3HcuWgvt2IhkMJ0RWSU/PAVuyVdIXAe48FKJHg3skGlVcPu5j3OvRgKEw+qhscw9SGu39O5Cw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.2.0</title>
-            <pubDate>Thu, 10 Dec 2026 18:26:59 -0700</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>20261210.1826</sparkle:version>
-            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px}h1,h2{font-size:15px}</style><h2>Kaiju 1.2 beta 3</h2>
-<h3>Compare with…</h3>
-<p>Right-click a Program, choose Compare with… and pick another one from any bank. Kaiju tells you first whether the two sound the same when played as saved, then lists what they differ in, named as on the KRONOS ("OSC1 Amplifier EG › Attack Time 0 → 23") and grouped by what it changes: the sound, the panel's controls, KARMA and the Drum Track. If their Drum Tracks play different Programs, "Compare these" compares those too.</p>
-<h3>Sub-categories</h3>
-<p>Choosing a sound by category now groups it by sub-category (A.Piano, Real E.Piano…), and the Programs and Combis tabs can narrow a category down to one of them. The names come from your PCG, so renamed ones show as you named them.</p>
-<h3>Building sound packs</h3>
-<ul>
-<li><b>Copy Drum Kits or not:</b> when Programs you paste from another PCG use Drum Kits this PCG doesn't have, Kaiju asks. "Don't Copy Drum Kits" brings only the Programs you copied. Tick "Don't ask again" to keep your answer; Settings › Importing changes it.
-</li>
-<li><b>No wave sequence bank? Kaiju adds one.</b> Pasting into a PCG saved with only some banks adds an empty wave sequence bank when the sounds need it, and the Wave Sequences tab can add one with a click.
-</li>
-<li><b>Global from another PCG:</b> a PCG saved without Global settings can get them from another PCG of the same keyboard, for the user scales or category names your sounds need. Use Add Global from… in the Global tab, or let Import offer it when the sounds need user scales.
-</li></ul>
-<h3>Sample Builder</h3>
-<ul>
-<li><b>Detect notes is surer:</b> samples recorded at a steady interval (one semitone, a minor third, an octave… apart, in file-name order) form a sequence. It fills in the notes that aren't clear and corrects one heard wrong, so a single misheard sample no longer shifts every zone after it.
-</li>
-<li><b>Zone handles:</b> a bar above the keyboard shows each zone. Drag the handle at a zone's end to stretch or shrink it.
-</li>
-<li><b>Drag a root on the keyboard:</b> drag a zone's dot to another key to make it the zone's root.
-</li>
-<li><b>Drag the values:</b> Root, Top, Tune and Level in the zone list follow a drag left and right (or up and down), as well as the arrows.
-</li>
-<li><b>Root on the left, center or right:</b> as on the KRONOS, choose where each sample's root key sits in its zone when spreading the samples over the keyboard.
-</li>
-<li><b>Seamless loops:</b> in Edit sample, Seamless end moves the loop's end to where the wave matches its start, and Crossfade blends the end of the loop into the audio before its start, for loops that don't bump.
-</li>
-<li><b>Labelled names:</b> the bank's name and the multisample's name now say which is which.
-</li>
-<li><b>KRONOS multisamples come in too:</b> drop a .KMP (with its sample folder) or a whole sample bank (.KSC) on the Sample Builder. Each multisample keeps its zones, root keys, tune, level and loops, ready to re-map or to save in a new bank.
-</li></ul>
-<h3>Set Lists</h3>
-<ul>
-<li><b>Initialize, with their sounds…:</b> select slots and remove them together with the Combis and Programs they play, when nothing else in the PCG uses them. Handy after copying a whole Set List from a library: delete the songs you don't want and their sounds go too.
-</li>
-<li><b>Copy and paste a Set List</b> in the list on the left (⌘C / ⌘V, Ctrl+C / Ctrl+V on Windows).
-</li></ul>
-<h3>Also new</h3>
-<ul>
-<li><b>Rename an open PCG</b> from the sidebar (right-click › Rename…), along with its .SNG and .KSC.
-</li>
-<li><b>The SGX-2 piano</b> a Program uses shows in its panel ("SGX-2 Berlin Grand"), so you know before copying it to a keyboard that may not have it.
-</li>
-<li><b>Track numbers in Program names</b> now list every track a Program plays in ("Eye Of The T1,5,7").
-</li>
-<li>Clearer wording in How Scenes Work, Save and Import.
-</li>
-<li>The Sample Builder no longer closes Kaiju when you remove a zone, or on Undo and Redo.
-</li></ul>
-<h3>On Windows</h3>
-<ul>
-<li>Play, Loop and the waveform in Multisamples now work with every library's samples.
-</li>
-<li>The user manual comes with Kaiju, in the Start menu, written for Windows.
-</li>
-<li>Betas update to the next beta through Check for Updates.
-</li></ul>
-<p>Thanks, Narf, for all the reports and ideas.</p>]]></description>
-            <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju-1.2.0-beta3-20261210.1826.zip" length="18527629" type="application/octet-stream" sparkle:edSignature="eLDw11FQm8/slLonpaj9c01i3a7vlHIupdld07JNzDpyJqS02b7+wQoDHysZq+PigJ3L2Qpv1BWcKU366cfDDg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261210.1826-20261209.1039.delta" sparkle:deltaFrom="20261209.1039" length="2293046" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PdrNgSLrFiyJvRs0VdgT4vUSRZcX7NZcxJOPBEgiIcHhgR26HXfeEMK42W01nhfagjOcc+ca+22SpwOiyTlBBw=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261210.1826-20261208.0931.delta" sparkle:deltaFrom="20261208.0931" length="2334738" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sIWzF3asvHpZlztE3d6fGo3s/P520VW+mnH7cvCfo6uxXmE6X7CldpJf1fd74UV1csdmfXSbis2/aljdk0DsCA=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261210.1826-20261202.2302.delta" sparkle:deltaFrom="20261202.2302" length="3318886" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="634FE36ugxHlrAJpVhk/YilcScKiqJ9rOX40DfuoNuDJFxCUNCrTDkOhRz29zwczLcoenHe2E1XiMy8qYN1aBA=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261210.1826-20261130.2255.delta" sparkle:deltaFrom="20261130.2255" length="4564722" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="aAx2n4sMcHugy8qn3DVv5ToYDTbLx7T+7mx5hs0JjOEcMMMUdWgOFhnd5G2QCOJlSH2a1ChVof7RMiMsS586CA=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261210.1826-20261117.1601.delta" sparkle:deltaFrom="20261117.1601" length="5566422" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5Q7D9/4w61OyAx5ldSyhUJJ4b981yp0zdOAz8kYucDZ2sb33YIzBljRI8LKUlNiIxI0phdmGfFQ5c7sScSBrAw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.2.0</title>
-            <pubDate>Wed, 09 Dec 2026 10:40:44 -0700</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>20261209.1039</sparkle:version>
-            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px}h1,h2{font-size:15px}</style><h2>Kaiju 1.2 beta 2</h2>
-<h3>Compare with…</h3>
-<p>Right-click a Program, choose Compare with… and pick another one from any bank. Kaiju tells you first whether the two sound the same when played as saved, then lists what they differ in, named as on the KRONOS ("OSC1 Amplifier EG › Attack Time 0 → 23") and grouped by what it changes: the sound, the panel's controls, KARMA and the Drum Track. If their Drum Tracks play different Programs, "Compare these" compares those too.</p>
-<h3>Sub-categories</h3>
-<p>Choosing a sound by category now groups it by sub-category (A.Piano, Real E.Piano…), and the Programs and Combis tabs can narrow a category down to one of them. The names come from your PCG, so renamed ones show as you named them.</p>
-<h3>Building sound packs</h3>
-<ul>
-<li><b>Copy Drum Kits or not:</b> when Programs you paste from another PCG use Drum Kits this PCG doesn't have, Kaiju asks. "Don't Copy Drum Kits" brings only the Programs you copied. Tick "Don't ask again" to keep your answer; Settings › Importing changes it.
-</li>
-<li><b>No wave sequence bank? Kaiju adds one.</b> Pasting into a PCG saved with only some banks adds an empty wave sequence bank when the sounds need it, and the Wave Sequences tab can add one with a click.
-</li>
-<li><b>Global from another PCG:</b> a PCG saved without Global settings can get them from another PCG of the same keyboard, for the user scales or category names your sounds need. Use Add Global from… in the Global tab, or let Import offer it when the sounds need user scales.
-</li></ul>
-<h3>Sample Builder</h3>
-<ul>
-<li><b>KRONOS multisamples come in too:</b> drop a .KMP (with its sample folder) or a whole sample bank (.KSC) on the Sample Builder. Each multisample keeps its zones, root keys, tune, level and loops, ready to re-map or to save in a new bank.
-</li></ul>
-<h3>Set Lists</h3>
-<ul>
-<li><b>Initialize, with their sounds…:</b> select slots and remove them together with the Combis and Programs they play, when nothing else in the PCG uses them. Handy after copying a whole Set List from a library: delete the songs you don't want and their sounds go too.
-</li>
-<li><b>Copy and paste a Set List</b> in the list on the left (⌘C / ⌘V, Ctrl+C / Ctrl+V on Windows).
-</li></ul>
-<h3>Also new</h3>
-<ul>
-<li><b>Rename an open PCG</b> from the sidebar (right-click › Rename…), along with its .SNG and .KSC.
-</li>
-<li><b>The SGX-2 piano</b> a Program uses shows in its panel ("SGX-2 Berlin Grand"), so you know before copying it to a keyboard that may not have it.
-</li>
-<li><b>Track numbers in Program names</b> now list every track a Program plays in ("Eye Of The T1,5,7").
-</li>
-<li>Clearer wording in How Scenes Work, Save and Import.
-</li>
-<li>The Sample Builder no longer closes Kaiju when you remove a zone, or on Undo and Redo.
-</li></ul>
-<h3>On Windows</h3>
-<ul>
-<li>Play, Loop and the waveform in Multisamples now work with every library's samples.
-</li>
-<li>The user manual comes with Kaiju, in the Start menu, written for Windows.
-</li>
-<li>Betas update to the next beta through Check for Updates.
-</li></ul>
-<p>Thanks, Narf, for all the reports and ideas.</p>]]></description>
-            <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju-1.2.0-beta2-20261209.1039.zip" length="18491139" type="application/octet-stream" sparkle:edSignature="zgQsvnJZ3btHGKcO98Zt0O2X2XYHKoEeRhVHf8L31PZONsM+4i2gDEEoOw9o14lNBkvp3qdO6HNSYa7f8/z3DQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261209.1039-20261208.0931.delta" sparkle:deltaFrom="20261208.0931" length="1340086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="63jX1+UbJ22ma7MSM1WU2OEaMf4u4yDCK/+l+DwiIa6ctNwvHyD2+5VirMJ7wWCWnwrWk5V+SmQ4LD/ZvpV7CQ=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261209.1039-20261202.2302.delta" sparkle:deltaFrom="20261202.2302" length="2838434" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MypAzrtnwGM0bQFuVMx5YCdZlYiThYEtQ2CVrEJDJ05UH3xWwf33KhUZMlfwwnWxXAY8H++OtTyUeuuYKR5bCw=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261209.1039-20261130.2255.delta" sparkle:deltaFrom="20261130.2255" length="4246046" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pS6LqUtKgIHSSHPW4rraFxpYWuFh/mDP9ACKi5sIzgOOnF3byIeeqFDxQNA8ZDUTUGBssV3QsBrVuv+iEseIBA=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261209.1039-20261117.1601.delta" sparkle:deltaFrom="20261117.1601" length="5130926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ulQmV8jNHW36nH+WCIZzZSfiJdplkI5rfVvwgG1s0isAcgMvpYhiz9QhjYpRQMsP6k/KkEciB1ouNACUhj3SAA=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261209.1039-20261112.2336.delta" sparkle:deltaFrom="20261112.2336" length="6764794" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="R83RZk1Q3sMJmFtNUl+0JL72JVwZWkFheWJc0Jik0DMVuKe97USEcFvPI4o28CTWhedyC1tyvAnd8AbD8FL9Bw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.2.0</title>
-            <pubDate>Tue, 08 Dec 2026 09:33:37 -0700</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>20261208.0931</sparkle:version>
-            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px}h1,h2{font-size:15px}</style><h2>Kaiju 1.2 beta 1</h2>
-<h3>Compare with…</h3>
-<p>Right-click a Program, choose Compare with… and pick another one from any bank. Kaiju tells you first whether the two sound the same when played as saved, then lists what they differ in, named as on the KRONOS ("OSC1 Amplifier EG › Attack Time 0 → 23") and grouped by what it changes: the sound, the panel's controls, KARMA and the Drum Track. If their Drum Tracks play different Programs, "Compare these" compares those too.</p>
-<h3>Sub-categories</h3>
-<p>Choosing a sound by category now groups it by sub-category (A.Piano, Real E.Piano…), and the Programs and Combis tabs can narrow a category down to one of them. The names come from your PCG, so renamed ones show as you named them.</p>
-<h3>Building sound packs</h3>
-<ul>
-<li><b>Copy Drum Kits or not:</b> when Programs you paste from another PCG use Drum Kits this PCG doesn't have, Kaiju asks. "Don't Copy Drum Kits" brings only the Programs you copied. Tick "Don't ask again" to keep your answer; Settings › Importing changes it.
-</li>
-<li><b>No wave sequence bank? Kaiju adds one.</b> Pasting into a PCG saved with only some banks adds an empty wave sequence bank when the sounds need it, and the Wave Sequences tab can add one with a click.
-</li>
-<li><b>Global from another PCG:</b> a PCG saved without Global settings can get them from another PCG of the same keyboard, for the user scales or category names your sounds need. Use Add Global from… in the Global tab, or let Import offer it when the sounds need user scales.
-</li></ul>
-<h3>Set Lists</h3>
-<ul>
-<li><b>Initialize, with their sounds…:</b> select slots and remove them together with the Combis and Programs they play, when nothing else in the PCG uses them. Handy after copying a whole Set List from a library: delete the songs you don't want and their sounds go too.
-</li>
-<li><b>Copy and paste a Set List</b> in the list on the left (⌘C / ⌘V, Ctrl+C / Ctrl+V on Windows).
-</li></ul>
-<h3>Also new</h3>
-<ul>
-<li><b>Rename an open PCG</b> from the sidebar (right-click › Rename…), along with its .SNG and .KSC.
-</li>
-<li><b>The SGX-2 piano</b> a Program uses shows in its panel ("SGX-2 Berlin Grand"), so you know before copying it to a keyboard that may not have it.
-</li>
-<li><b>Track numbers in Program names</b> now list every track a Program plays in ("Eye Of The T1,5,7").
-</li>
-<li>Clearer wording in How Scenes Work, Save and Import.
-</li>
-<li>Removing a zone in the Sample Builder no longer closes Kaiju.
-</li></ul>
-<h3>On Windows</h3>
-<ul>
-<li>Play, Loop and the waveform in Multisamples now work with every library's samples.
-</li>
-<li>The user manual comes with Kaiju, in the Start menu, written for Windows.
-</li>
-<li>Betas update to the next beta through Check for Updates.
-</li></ul>
-<p>Thanks, Narf, for all the reports and ideas.</p>]]></description>
-            <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju-1.2.0-beta1-20261208.0931.zip" length="18480827" type="application/octet-stream" sparkle:edSignature="YDGK0bh8nP2/u3WXJSycXlrA6MVp8lvt3LA9RqmHtyCeHMarww9rT8Wl2T0MYuqLbyxHVsObTNml8JkJDJA5Dg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261208.0931-20261202.2302.delta" sparkle:deltaFrom="20261202.2302" length="2813030" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="NM1kX4KjAWaLUC6IjqKLJYE/VaRMCRDDCnJlYmCjNsrAaX4H3//e/0G3lDOyUYO71ffngf+qPaw7JSG2apfnBg=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261208.0931-20261130.2255.delta" sparkle:deltaFrom="20261130.2255" length="4231142" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UIXeXbLygwANa1u4MiV6zCOunOFW2B6VCa//nfWPHVRwQzwC4uZjfLxA8uH8+lvXF2/2zscU4IextWpvn+F3AA=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261208.0931-20261117.1601.delta" sparkle:deltaFrom="20261117.1601" length="5121462" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="u691gC4xHft8QR3rbjNm7UE1xHy6LKYvLDhpGYsJ9HnAuy8kPCTT2Z9Ro0WLjfYIHz2ch0VHC16qYskKRHUxAw=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261208.0931-20261112.2336.delta" sparkle:deltaFrom="20261112.2336" length="6773566" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jC/S2ItIxaiV6Bwz8HsQQagRKlaHqX5uqHeG+RNcPan8RnPYtffTFP+dZLB4sKDXDYvnmEHFTtdmoqS82ewbDA=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261208.0931-20261112.1605.delta" sparkle:deltaFrom="20261112.1605" length="6823694" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qTPipfpP/EQsaOEoT/muX40+92tXnkV/OcjQPac709MCTdCisCDo2UPJOOQv79pDSjJwfThRVUIHXsqbHV/+Aw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.1.1</title>
-            <pubDate>Wed, 02 Dec 2026 23:03:03 -0700</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>20261202.2302</sparkle:version>
-            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px}h1,h2{font-size:15px}</style><h2>Kaiju 1.1.1 beta 2</h2>
-<h3>Copy and paste</h3>
-<ul>
-<li><b>Copy Drum Kits or not:</b> when Programs you paste from another PCG use Drum Kits this PCG doesn't have, Kaiju asks. "Don't Copy Drum Kits" brings only the Programs you copied, without the extra drum Programs of their Drum Tracks. Tick "Don't ask again" to keep your answer; Settings › Importing changes it.
-</li>
-<li><b>No wave sequence bank? Kaiju adds one.</b> Pasting into a PCG saved with only some banks adds an empty wave sequence bank when the sounds need it. On Import, "Where does … go?" offers to add the missing bank.
-</li></ul>
-<h3>Set Lists</h3>
-<ul>
-<li><b>Initialize, with their sounds…:</b> select slots and remove them together with the Combis and Programs they play, when nothing else in the PCG uses them. Handy after copying a whole Set List from a library: delete the songs you don't want and their sounds go too.
-</li>
-<li><b>⌘C / ⌘V on a Set List</b> in the list on the left.
-</li>
-<li>A slot no longer shows another Set List's name after switching lists.
-</li></ul>
-<h3>Also new</h3>
-<ul>
-<li><b>Rename an open PCG</b> from the sidebar (right-click › Rename…), with its .SNG and .KSC.
-</li>
-<li><b>The SGX-2 piano</b> a Program uses shows in its panel ("SGX-2 Berlin Grand"), so you know before copying it to a keyboard that may not have it.
-</li>
-<li><b>Track numbers in Program names</b> now list every track a Program plays in ("Eye Of The T1,5,7").
-</li>
-<li>Clearer wording: "Required User Samples", "Internal KRONOS sample data used", and How Scenes Work.
-</li>
-<li>Closing the main window with its red button no longer leaves Kaiju without a window: click the Dock icon to bring it back.
-</li></ul>
-<p>Thanks, Narf, for all the reports.</p>]]></description>
-            <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju-1.1.1-beta2-20261202.2302.zip" length="18082459" type="application/octet-stream" sparkle:edSignature="JLeCNzHKF3F4Nnw86GoM/K4fBtOgkwfqyQzUTcFcbSpMzVgAyh2gYXfFAcG8Sicc9qW1zI+reWxSaj3rae8NDw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261202.2302-20261130.2255.delta" sparkle:deltaFrom="20261130.2255" length="3755902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mWXdqtDFCZMmbShfL2eyPLNzqXtHUCnqnpV38SpWm9pcCNRNHNLtkON1bH85JtvTdArq68jL1mzsu9XY3e7EAA=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261202.2302-20261117.1601.delta" sparkle:deltaFrom="20261117.1601" length="4682942" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LijLLJaM0M0SPQs0jbGghA9Aj0+0YwvNlgPDYkbfrFM9BIw0LCa14xgSiVm5qMKQXZNCpu8QXU/H9FEJasCmBw=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261202.2302-20261112.2336.delta" sparkle:deltaFrom="20261112.2336" length="6432886" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="a86/pFZqawz88KWBo0bHASXwUoS93CKMofwNLcd4q+Efu1qupjaAhwkR7IB1rfavw/babsmBZF0/6P5TOUSDCg=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261202.2302-20261112.1605.delta" sparkle:deltaFrom="20261112.1605" length="6483538" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AWG1ij8C9ujT6ESlm8Ud1sMSF+aU5+6tNcWOhO8u6dktQR00hr6x58EOKVCOgdnUmUAf/CyZVgMQ7QoY+4W1Cg=="/>
-                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261202.2302-20261111.1615.delta" sparkle:deltaFrom="20261111.1615" length="6599770" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qEklOUzZ69Q04vWA40QxP+tVXuIslqAUkQ48ZBShVD/zQUvTqqxPBCdBwcD6ETJvK+Kq5UZFBjwwv2AoM2r4CA=="/>
             </sparkle:deltas>
         </item>
         <item>
