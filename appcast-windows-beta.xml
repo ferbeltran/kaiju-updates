@@ -6,6 +6,63 @@
       <title>Kaiju 1.2.0</title>
       <sparkle:version>1.2.0</sparkle:version>
       <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <pubDate>Mon, 14 Dec 2026 21:16:00 +0000</pubDate>
+      <description><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px}h1,h2{font-size:15px}</style><h2>Kaiju 1.2</h2>
+<p>A lot of this version came from building sound packs myself and from your reports during the betas. Here's what's new.</p>
+<h3>Combi effects</h3>
+<p>Double-click a Combi and there's a new Effects page. You see where every track's sound goes, its sends to the Master Effects, the 12 Insert Effects with the tracks feeding each one, and the Master and Total Effects. Click an effect's name to choose another one, send an IFX into a later IFX or out to any bus, turn effects on and off, and set each Master Effect's Return. Fine-tuning an effect's parameters is still done on the KRONOS.</p>
+<h3>Compare with…</h3>
+<p>Right-click a Program, choose Compare with… and pick another one. Kaiju first tells you if the two sound the same, then lists what's different, named as on the KRONOS ("OSC1 Amplifier EG › Attack Time 0 → 23"). Great for finding out what you changed in that copy you saved months ago.</p>
+<h3>Sub-categories</h3>
+<p>Picking a sound by category now groups it by sub-category (A.Piano, Real E.Piano…), and the Programs and Combis tabs can narrow a category down to one of them.</p>
+<h3>KRONOS 2 and 3 sounds on a KRONOS or KRONOS X</h3>
+<p>Libraries made on a KRONOS 2 or 3 can use the Berlin Grand (EXs17) or the KORG EXs Collection (EXs18), which the first KRONOS and the KRONOS X don't have. Those tracks used to go silent. Now, when you import or paste them into a KRONOS or KRONOS X PCG, Kaiju adapts them: Berlin pianos play the German D Grand, and EXs18 sounds play a factory Program of the same kind. You can choose a different one, or turn it off if you have those sounds loaded.</p>
+<h3>Sample Builder</h3>
+<ul>
+<li><b>Projects:</b> save your whole session as a project (.ksp) and keep working on a bank another day, on the Mac or on Windows. If Kaiju closes before you save, it offers to recover your work.
+</li>
+<li><b>KRONOS multisamples come in too:</b> drop a .KMP or a whole sample bank (.KSC) and edit it like your own samples.
+</li>
+<li><b>Better note detection:</b> samples recorded at a steady interval are read as a sequence, so one note heard wrong no longer shifts every zone after it.
+</li>
+<li><b>Easier editing:</b> drag zone edges and root keys right on the keyboard, drag the values in the zone list, and choose where the root sits in each zone, as on the KRONOS.
+</li>
+<li><b>Smoother loops:</b> Seamless end and Crossfade in Edit sample. Loops also no longer click on the KRONOS: if you made a bank with an older version, save it again.
+</li>
+<li><b>+12dB is now your choice,</b> off by default, so banks play at the level of your audio.
+</li>
+<li><b>Rename a sample</b> with a double-click.
+</li></ul>
+<h3>Building sound packs</h3>
+<ul>
+<li><b>Copy Drum Kits or not:</b> when Programs you paste need Drum Kits your PCG doesn't have, Kaiju asks if you want to bring them.
+</li>
+<li><b>Missing wave sequence bank?</b> Kaiju adds one when the sounds need it.
+</li>
+<li><b>Global from another PCG:</b> a PCG saved without Global can take the user scales and category names from another PCG of the same keyboard.
+</li></ul>
+<h3>Set Lists</h3>
+<ul>
+<li><b>Initialize, with their sounds:</b> remove slots together with the Combis and Programs they play, if nothing else uses them. Perfect after copying a whole Set List from a library.
+</li>
+<li><b>Copy and paste a whole Set List</b> with Ctrl+C / Ctrl+V.
+</li></ul>
+<h3>Also new</h3>
+<ul>
+<li>Rename an open PCG from the sidebar, along with its .SNG and .KSC.
+</li>
+<li>A Program's panel shows when it uses the SGX-2 piano, so you know before copying it to a keyboard that may not have it.
+</li>
+<li>Plus a good number of fixes.
+</li></ul>
+<p>Thanks again to everyone who tried the betas, and a special thanks to Narf for all the reports and ideas.</p>]]></description>
+      <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/windows/Kaiju-Setup-1.2.0.exe" sparkle:os="windows-x64" length="45113062" type="application/octet-stream"
+                 sparkle:installerArguments="/SILENT /SP- /NOCANCEL /NORESTART" sparkle:edSignature="GSpg/+vNgYzmiJSHAnV6qxht1Rzivdg56RHW5y9SWsCDf3eGAW+Zwpj31TzwtJJ6y65z4tfNk78ha7XiEu0aDg=="/>
+    </item>
+    <item>
+      <title>Kaiju 1.2.0</title>
+      <sparkle:version>1.2.0</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
       <pubDate>Mon, 14 Dec 2026 20:45:23 +0000</pubDate>
       <description><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px}h1,h2{font-size:15px}</style><h2>Kaiju 1.2</h2>
 <p>A lot of this version came from building sound packs myself and from your reports during the betas. Here's what's new.</p>
