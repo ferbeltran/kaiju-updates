@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px}h1,h2{font-size:15px}</style><h2>Kaiju 1.2.1</h2>
+<p>This update fixes a bug when saving with <b>Copy samples</b>. If you use your own sample banks, please read on.</p>
+<h3>The bug</h3>
+<p>When you saved a new PCG with <b>Copy samples</b>, Kaiju put the sample banks your imported sounds need next to it. If that folder already had another sample bank with the same name, Kaiju wrote over it. Your own samples in that folder were replaced, and the sounds that used them stopped playing on the KRONOS.</p>
+<p>It only happened when both banks had the same name, but that's common: the KRONOS calls every Save All "NEWFILE".</p>
+<h3>What changed</h3>
+<p>Kaiju never writes over another sample bank now. It copies the library's bank with a new name ("NEWFILE 2"), your sounds still find their samples, and the README next to the PCG tells you what was renamed.</p>
+<h3>Were you affected?</h3>
+<p>Only if you saved with <b>Copy samples</b> into a folder that already had a sample bank with the same name as one of the library's. If your own sounds went silent after that, don't use the bank in that folder: load your sample bank from your original copy or a backup.</p>
+<h3>Also</h3>
+<p>The README next to a saved PCG now explains User Sample Banks the way the KRONOS uses them: add their _UserBank.KSC to the Autoload list. Loading the .KSC itself with Append fills the sample memory with the whole bank.</p>
+<p>Thanks to the customer who sent his files and tested patiently until we found it, and sorry to anyone it affected.</p>
