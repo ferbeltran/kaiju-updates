@@ -3,6 +3,32 @@
   <channel>
     <title>Kaiju for Windows (beta)</title>
     <item>
+      <title>Kaiju 1.2.2</title>
+      <sparkle:version>1.2.2</sparkle:version>
+      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+      <pubDate>Mon, 21 Dec 2026 18:32:35 +0000</pubDate>
+      <description><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px}h1,h2{font-size:15px}</style><h2>Kaiju 1.2.2</h2>
+<h3>Add to Set List</h3>
+<p>Select several Programs or Combis, right-click › Add to Set List… and pick a set list and the slot to start from. They go into the empty slots from there on, in order, each named after its sound. Slots you already use stay as they are. Filling a set list with all your band's Combis is now one step instead of one slot at a time. Thanks to Michael for asking.</p>
+<h3>Sample Builder</h3>
+<p>Select several samples (Ctrl- or Shift-click on Windows, Ctrl+- or Shift-click on the Mac) to give them the same Tune, Level or Loop in one go, and click the Loop column's title to loop every sample of the multisample. Thanks to Narf for asking.</p>]]></description>
+      <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/windows/Kaiju-Setup-1.2.2.exe" sparkle:os="windows-x64" length="45177733" type="application/octet-stream"
+                 sparkle:installerArguments="/SILENT /SP- /NOCANCEL /NORESTART" sparkle:edSignature="LlwjssZR3RsN4CqTzmAtCiR/1sy+4m38XTDS48SEH/fYiB2C5k+ubuIjcQdwxJKNlmlfrjcbZ7dJyiy+mcwdBQ=="/>
+    </item>
+    <item>
+      <title>Kaiju 1.2.2</title>
+      <sparkle:version>1.2.2</sparkle:version>
+      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+      <pubDate>Mon, 21 Dec 2026 18:32:35 +0000</pubDate>
+      <description><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px}h1,h2{font-size:15px}</style><h2>Kaiju 1.2.2</h2>
+<h3>Add to Set List</h3>
+<p>Select several Programs or Combis, right-click › Add to Set List… and pick a set list and the slot to start from. They go into the empty slots from there on, in order, each named after its sound. Slots you already use stay as they are. Filling a set list with all your band's Combis is now one step instead of one slot at a time. Thanks to Michael for asking.</p>
+<h3>Sample Builder</h3>
+<p>Select several samples (Ctrl- or Shift-click on Windows, Ctrl+- or Shift-click on the Mac) to give them the same Tune, Level or Loop in one go, and click the Loop column's title to loop every sample of the multisample. Thanks to Narf for asking.</p>]]></description>
+      <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/windows/Kaiju-Setup-1.2.2-arm64.exe" sparkle:os="windows-arm64" length="44127586" type="application/octet-stream"
+                 sparkle:installerArguments="/SILENT /SP- /NOCANCEL /NORESTART" sparkle:edSignature="qLa7NU4wjetKOVC7gffNjt8M8XOoxQMeatR86FxbLJ5PuMnIt/6xLbmPoGgbuhLQsL30Xxe1ptzHWLa1UG9oCg=="/>
+    </item>
+    <item>
       <title>Kaiju 1.2.1</title>
       <sparkle:version>1.2.1</sparkle:version>
       <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
