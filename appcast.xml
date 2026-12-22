@@ -3,6 +3,39 @@
     <channel>
         <title>Kaiju</title>
         <item>
+            <title>1.3.0</title>
+            <pubDate>Tue, 22 Dec 2026 16:30:02 -0700</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261222.1629</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px}h1,h2{font-size:15px}</style><h2>Kaiju 1.3 beta 1</h2>
+<h3>Combine sample banks</h3>
+<p>Building a pack one song at a time usually leaves you with one sample bank per song. Now, open the folder with your banks (and the PCGs that play them), and in the Multisamples tab <b>Combine Banks…</b> writes the banks you tick as one bank, with a copy of each PCG that plays them, pointed at it. Every Program, wave sequence and drum kit keeps playing the same samples, and your original PCGs and banks stay as they are. One bank to put in Autoload instead of one per song.</p>
+<ul>
+<li><b>A pack that grows:</b> choose <i>“its bank” with the others added (same ID)</i>. The new songs' samples go after the ones people already have, which keep their numbers, so everything they made with the old bank keeps playing once they swap in the updated one.
+</li>
+<li><b>Sounds copied first:</b> open Combine Banks with a PCG selected and only the banks that PCG plays come ticked.
+</li>
+<li>Banks with two samples of the same number (some made on the KRONOS have them) now combine.
+</li></ul>
+<h3>Also</h3>
+<ul>
+<li>Betas are now offered only betas, and releases only releases: whoever moves from a beta to a release stops getting betas.
+</li>
+<li>The Multisamples tab's buttons no longer cut their labels.
+</li></ul>
+<p>Thanks to Narf for the idea and the test files.</p>]]></description>
+            <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju-1.3.0-beta1-20261222.1629.zip" length="19537516" type="application/octet-stream" sparkle:edSignature="eW9TIuNs0k1FTZUEhbHWr+n9kgQCorZ60ix3caL77bEen4bbGxLujryZx94Jg7LUcc4VmNZvcfTOSSwXhP1pDQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261222.1629-20261219.2305.delta" sparkle:deltaFrom="20261219.2305" length="2591350" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="F/FmBrQYlszaEy+t5vR+VTIZOF9O7TgHly90O3D7OcYLWYvQvDz4WtXwMlN+lTVdiZQ3tqJTDdqe12y5YsFAAQ=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261222.1629-20261215.0047.delta" sparkle:deltaFrom="20261215.0047" length="3334238" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tViycZHEDeZXqd/yMlHlMKvUPFKPPZgoqu/jkGZr1NzM7DWe6ElPlf7jGOVjRpoyZg97QaRngqWMgyM2WBWQCw=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261222.1629-20261213.1349.delta" sparkle:deltaFrom="20261213.1349" length="3631130" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QoKp6ml9A5vyfOEnZweqULZGx0Rs7dSx79ts/jfLZAZbC8reUPpZFYbibXA0g05dLGKFAljLUk0gVVmhhSLQDQ=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261222.1629-20261212.1211.delta" sparkle:deltaFrom="20261212.1211" length="3624013" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="epT/+TmP7ExnGqk2gz3zoxacr33bLgm38sIi25CLv+Fj0nwNDONlZWqjf5EQ7Tjjf9Dm2FBRc64AT7g8CE+RBg=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261222.1629-20261211.1859.delta" sparkle:deltaFrom="20261211.1859" length="3974214" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5AC/oIoB7CrC65aGqteZquxXPYhnYM9ob0PrXTXc6pjtNaHQJQVxOnulkHorc8W/IhY0gt3d04IV4R5UcfdrAg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.2.2</title>
             <pubDate>Sat, 19 Dec 2026 23:06:12 -0700</pubDate>
             <sparkle:version>20261219.2305</sparkle:version>
