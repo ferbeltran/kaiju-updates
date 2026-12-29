@@ -4,6 +4,45 @@
         <title>Kaiju</title>
         <item>
             <title>1.3.0</title>
+            <pubDate>Tue, 29 Dec 2026 10:37:38 -0700</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261229.1036</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px}h1,h2{font-size:15px}</style><h2>Kaiju 1.3 beta 3</h2>
+<h3>Combine sample banks</h3>
+<ul>
+<li><b>A progress bar while combining:</b> after you choose the folder, the window shows how much of the samples Kaiju has copied, so you can tell Kaiju is working, even with large sample banks that take a few minutes.
+</li>
+<li><b>Name the updated PCG files:</b> each updated PCG file is saved with "Combined" added to its name, and you can type another name in the window before Kaiju saves it. Suggested by Narf.
+</li>
+<li><b>Large sample libraries:</b> opening a folder with several large sample banks no longer makes Kaiju look frozen. The Multisamples tab shows a progress bar while Kaiju reads the multisamples, and the rest of Kaiju keeps responding.
+</li></ul>
+<h3>Smart Transpose</h3>
+<ul>
+<li><b>Clearer warning:</b> the warning for a transposed set list slot now says which sounds will play the wrong drums or samples, why, and what "Fix with a copy" and "Also fix" do.
+</li></ul>
+<h3>Saving</h3>
+<ul>
+<li><b>Save a report:</b> untick it in the save window to save a new PCG file without the README.txt next to it. Kaiju remembers the choice. Suggested by Narf.
+</li></ul>
+<h3>Windows</h3>
+<ul>
+<li><b>Bigger notes editor:</b> a set list slot's notes have an Expand button that opens the notes in a big window, as on the Mac. Thanks to Christos for asking.
+</li>
+<li><b>Fixed:</b> a set list slot's notes showed only their first line in the panel on the right; every line shows now.
+</li></ul>]]></description>
+            <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju-1.3.0-beta3-20261229.1036.zip" length="19630819" type="application/octet-stream" sparkle:edSignature="AN6bBfRda+CQY0vOOhfw7hxdTMMAIqqBUT6srCjN+4PvXyTV8h3Rwu/cbZ3u1vdg6OY9YnCJBuzK5yaafVfwDw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261229.1036-20261228.2146.delta" sparkle:deltaFrom="20261228.2146" length="1690530" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PZrNYB4RcHa8DV9iaHmPsczzYjJizdvQVN8RkaUwTfl+6Lqc2i3YCRFoUQNFdDFUtDLUeKR6DOChXssbssM1Bg=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261229.1036-20261228.0154.delta" sparkle:deltaFrom="20261228.0154" length="2033262" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="aOIouL/3h1TcSr7yZv8X3fI28aDfjxclksA0A2GT7gwWof2MY/cJf0yiS/JeMasMjXC2kllhuyV2OGVKKVVeCQ=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261229.1036-20261223.0940.delta" sparkle:deltaFrom="20261223.0940" length="2282170" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="efs3sKLRxyaf2kzjSfTqStvHNs/HcV2y9zbuEWS+WUcnUNbfbFK6XzicUMMTLLk/6h2fPkvnqstb6RAZ6xhhDw=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261229.1036-20261222.1648.delta" sparkle:deltaFrom="20261222.1648" length="2733278" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="imRq9/VJYCdWoBNorVJT5W7oM0HMekN83ba7QOuH+HlEG4tb8h8lmJsST9HDG+wQDdvX45OSkPCP2fcNLsmaDQ=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261229.1036-20261222.1629.delta" sparkle:deltaFrom="20261222.1629" length="2730938" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OcRAKyZ5/JAnJbBhuMrD+IIm5G80bmCMSH5PoNeOZHIHgz1X0GoSM7OWyi7e0fjqI+HbViXhVw8bFKJuKv+NAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.3.0</title>
             <pubDate>Mon, 28 Dec 2026 21:47:12 -0700</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>20261228.2146</sparkle:version>
