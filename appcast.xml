@@ -4,6 +4,32 @@
         <title>Kaiju</title>
         <item>
             <title>1.3.0</title>
+            <pubDate>Wed, 30 Dec 2026 13:04:49 -0700</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261230.1304</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px}h1,h2{font-size:15px}</style><h2>Kaiju 1.3 beta 4</h2>
+<h3>Saving</h3>
+<ul>
+<li><b>Copy only the samples you use:</b> when you save with Copy samples, Kaiju copies only the multisamples and samples that the sounds in the new PCG play, instead of the whole sample bank. A song imported from a pack brings only that song's samples. They go into a new sample bank that the new PCG uses, named like the new PCG file, as the Kronos does with Save All, so the new PCG and its sample bank go together; you can type another name in the save window. Your original sample banks remain unchanged. Thanks to Narf for reporting it.
+</li></ul>
+<h3>Combine sample banks</h3>
+<ul>
+<li><b>Name the updated PCG files:</b> each updated PCG file is saved with "Combined" added to its name, and you can type another name in the window before Kaiju saves it. Suggested by Narf.
+</li></ul>
+<h3>Large sample libraries</h3>
+<ul>
+<li><b>No more frozen window:</b> opening a folder with several large sample banks no longer makes Kaiju look frozen. The Multisamples tab shows a progress bar while Kaiju reads the multisamples, and the rest of Kaiju keeps responding.
+</li></ul>]]></description>
+            <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju-1.3.0-beta4-20261230.1304.zip" length="19725054" type="application/octet-stream" sparkle:edSignature="uW7HZThThZXJfxrIGatFoPNT7LZFsjWT6mAzVsyBkf3nCuNc8IHQJUNnlL21o4ks8wN+gZ/6qiQWrO+9267PBw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261230.1304-20261230.1020.delta" sparkle:deltaFrom="20261230.1020" length="1199194" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dnM2raBo8J1dwnxNcG0fzn199VHO/bI1xY3G9OnWy66huESXMa0cqGzHB8v0K3Pb6omnne+HFAEjH9QJdy7iBA=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20261230.1304-20261219.2305.delta" sparkle:deltaFrom="20261219.2305" length="3322526" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mM8aTjkbWkbSvdz3AD7VybS/+n8dVV31CYZAXCHRKE9Azn/A3RwsEVA2BYkV5DuHkAxxaNaJz8yvTkNE2FIFAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.3.0</title>
             <pubDate>Wed, 30 Dec 2026 10:21:39 -0700</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>20261230.1020</sparkle:version>
