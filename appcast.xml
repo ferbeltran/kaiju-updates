@@ -4,6 +4,39 @@
         <title>Kaiju</title>
         <item>
             <title>1.3.0</title>
+            <pubDate>Fri, 01 Jan 2027 14:44:31 -0700</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20270101.1443</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<!doctype html><meta charset="utf-8"><style>body{font:13px -apple-system,sans-serif;margin:12px}h1,h2{font-size:15px}</style><h2>Kaiju 1.3 beta 5</h2>
+<h3>German</h3>
+<ul>
+<li><b>Kaiju in German:</b> choose Deutsch in Settings › Language. Thanks to Fred Brunner for asking for it and for offering to help with the terminology.
+</li></ul>
+<h3>Sample Builder</h3>
+<ul>
+<li><b>A new look:</b> the three steps at the top (Add audio, Map on the keyboard, Save for the KRONOS), the keyboard above the samples, and each sample shown with its waveform, its loop, the keys it covers and its settings. Choose Cards or List above the samples.
+</li>
+<li><b>Fades:</b> drag a top corner of a sample's waveform to fade in the start or fade out the end of the sample. The arrow next to Edit sample has Normalize and Remove silence at the start. ⌘Z undoes each edit. Your audio files don't change.
+</li>
+<li><b>Play with a MIDI keyboard:</b> a MIDI keyboard connected to the Mac plays the selected multisample, chords too. The keys you play and the samples sounding light up. Esc stops every sound.
+</li>
+<li><b>Import E-mu Emulator IV CD-ROMs:</b> drop the disc's .ISO file on the Sample Builder and choose presets from the list. Each preset becomes a multisample with its loops and tuning, and Convert MS to Program gives the Program the preset's volume envelope. The .ISO file remains unchanged.
+</li></ul>
+<h3>Fixed</h3>
+<ul>
+<li>Mac: with the Darker and Neon themes on macOS 27, the Settings window didn't show its tabs (General, Files, About) or its window buttons.
+</li></ul>]]></description>
+            <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju-1.3.0-beta5-20270101.1443.zip" length="20466899" type="application/octet-stream" sparkle:edSignature="Ebtay6zSgGwpMBVBwRu10VhBk8On8X0yxh74GsxfvgBSSyiDS5U7SlkjxJSsfQi+FB/jcoERBOXF2AUXIeZPBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20270101.1443-20261230.1304.delta" sparkle:deltaFrom="20261230.1304" length="4615262" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5iiLoWn7rsgII11mgXy1Z24F9ZyVytWFg1ZBsyiOw236O0n5rrMAJT1yqszcL5St57OWxa3bokKzv+vmN6uJDw=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20270101.1443-20261230.1020.delta" sparkle:deltaFrom="20261230.1020" length="4616138" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="B/2cJ++uZFmbawmrplY3xBSdGdTs2BauLPK4DpNJ8LAh91wkvCUYGwqQIp4nuSoNKa3eKoD/NM/Ig6SNNAlRCw=="/>
+                <enclosure url="https://ferbeltran.github.io/kaiju-updates/downloads/Kaiju%20Beta20270101.1443-20261219.2305.delta" sparkle:deltaFrom="20261219.2305" length="5385286" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IvmKcUY3WK78Fun4K+HkdJN+M1hkLYATpNfmv04grMevKi3e243YnfDWtjM/5fdYuoP2kCDJAk9XN1xdUIJBDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.3.0</title>
             <pubDate>Wed, 30 Dec 2026 13:04:49 -0700</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>20261230.1304</sparkle:version>
